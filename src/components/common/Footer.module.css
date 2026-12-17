@@ -1,0 +1,53 @@
+.footer {
+    background-color: transparent;
+    padding: 15px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+.containerFooter {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 80%;
+    padding: 20px;
+    background-color: var(--background-color-element);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+    border: solid 1px rgba(255, 255, 255, 0.2);
+    transition: background-color 0.5s;
+}
+
+.containerFooter p {
+    font-size: 1.3rem;
+    color: var(--paragraph-color);
+    margin: 0;
+}
+
+.containerFooter a i {
+    color: var(--i-color);
+    padding: 5px;
+    margin: 0px 5px;
+    border: solid 2px var(--i-border-color);
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+}
+
+.containerFooter a i:hover {
+    color: var(--i-hover);
+}
+
+.gaucheFooter a {
+    color: var(--liens);
+    font-size: 1.1rem;
+    text-decoration: none;
+    font-family: 'roboto-light';
+}
+
+.gaucheFooter {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+}

@@ -2,7 +2,7 @@ import { useState } from "react";
 import { Link } from "react-router-dom";
 import logo from "../../assets/img/logo/logo-removebg-sansNom.png";
 import styles from "./Header.module.css";
-import { allLinks } from "../../constants/navigation";
+import { navLinks } from "../../constants/navigation";
 
 const Header = () => {
   const [isMenuOpen, setIsMenuOpen] = useState(false);
@@ -33,7 +33,7 @@ const Header = () => {
           aria-label="Navigation principale"
           className={`${styles.links} ${isMenuOpen ? styles.isOpen : ""}`}
         >
-          {allLinks.map((item) => (
+          {navLinks.map((item) => (
             <Link
               key={item.link}
               to={item.link}

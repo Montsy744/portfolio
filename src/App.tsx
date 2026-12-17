@@ -7,6 +7,7 @@ import {
 import { useEffect } from "react";
 import Home from "./pages/Home";
 import Header from "./components/common/Header";
+import Footer from "./components/common/Footer";
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -35,7 +36,7 @@ function App() {
         </Routes>
       </main>
 
-
+      <Footer />
 
     </Router>
   );

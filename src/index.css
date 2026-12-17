@@ -49,3 +49,23 @@ body::before {
     opacity: 1;
     pointer-events: none;
 }
+
+.underline-effect {
+    position: relative;
+    text-decoration: none;
+}
+
+.underline-effect::after {
+    content: "";
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--liens);
+    transition: width 0.3s ease-out;
+}
+
+.underline-effect:hover::after {
+    width: 100%;
+}
