@@ -14,7 +14,7 @@ const Footer = () => {
             {legalLink.text}
           </Link>
         </div>
-        <div>
+        <div className={styles.socialLinks}>
           {footerRedirectionLinks.map((link) => (
             <a
               key={link.id}
