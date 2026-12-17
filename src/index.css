@@ -1,71 +1,74 @@
 * {
-    margin: 0;
-    padding: 0;
-    box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
 }
 
 :root {
-    --background-color-element: rgba(255, 255, 255, 0.3);
-    --liens: #000000;
-    --liens-hover: #4D5A5D;
-    --paragraph-color: #000000;
-    --i-color: #000000;
-    --i-border-color: rgba(255, 255, 255, 0.2);
-    --i-hover: #4D5A5D;
+  --background-color-element: rgba(255, 255, 255, 0.3);
+  --text-color: #000000;
+  --color-ombre-logo: rgba(0, 0, 0, 0.3);
+  --liens: #000000;
+  --liens-hover: #4d5a5d;
+  --paragraph-color: #000000;
+  --i-color: #000000;
+  --i-border-color: rgba(255, 255, 255, 0.2);
+  --i-hover: #4d5a5d;
 
-    --glass-effect-border: rgba(255, 255, 255, 0.2);
-    --glass-effect-box-shadow: rgba(0, 0, 0, 0.1);
+  --glass-effect-border: rgba(255, 255, 255, 0.2);
+  --glass-effect-box-shadow: rgba(0, 0, 0, 0.1);
 }
 
 @font-face {
-    font-family: 'Roboto-Bold';
-    src: url('./assets/fonts/Roboto_Condensed-Bold.ttf');
+  font-family: "Roboto-Bold";
+  src: url("./assets/fonts/Roboto_Condensed-Bold.ttf");
 }
 
 @font-face {
-    font-family: 'roboto-light';
-    src: url('./assets/fonts/Roboto-Light.ttf');
+  font-family: "roboto-light";
+  src: url("./assets/fonts/Roboto-Light.ttf");
 }
 
 @font-face {
-    font-family: 'chery';
-    src: url('./assets/fonts/CherryBombOne-Regular.ttf');
+  font-family: "chery";
+  src: url("./assets/fonts/CherryBombOne-Regular.ttf");
 }
 
 body {
-    min-height: 100vh;
-    display: flex;
-    flex-direction: column;
-    position: relative;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  position: relative;
 }
 
 body::before {
-    content: "";
-    position: fixed;
-    inset: 0;
-    z-index: -1;
-    background: url(./assets/img/backgrounds/bwca-day.png) center center / cover no-repeat;
-    transition: opacity 3s cubic-bezier(1, 0.5, 0.6, 1);
-    opacity: 1;
-    pointer-events: none;
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: url(./assets/img/backgrounds/bwca-day.png) center center / cover
+    no-repeat;
+  transition: opacity 3s cubic-bezier(1, 0.5, 0.6, 1);
+  opacity: 1;
+  pointer-events: none;
 }
 
 .underline-effect {
-    position: relative;
-    text-decoration: none;
+  position: relative;
+  text-decoration: none;
 }
 
 .underline-effect::after {
-    content: "";
-    position: absolute;
-    bottom: 0;
-    left: 0;
-    width: 0;
-    height: 2px;
-    background-color: var(--liens);
-    transition: width 0.3s ease-out;
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: var(--liens);
+  transition: width 0.3s ease-out;
 }
 
 .underline-effect:hover::after {
-    width: 100%;
+  width: 100%;
 }

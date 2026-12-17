@@ -29,10 +29,10 @@ function App() {
       <main className="app-main">
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/pages/about" element={<Home />} />
-          <Route path="/pages/competences" element={<Home />} />
-          <Route path="/pages/portfolio" element={<Home />} />
-          <Route path="/pages/defis" element={<Home />} />
+          <Route path="/about" element={ <div></div> } />
+          <Route path="/competences" element={ <div></div> } />
+          <Route path="/portfolio" element={ <div></div> } />
+          <Route path="/defis" element={ <div></div> } />
         </Routes>
       </main>
 

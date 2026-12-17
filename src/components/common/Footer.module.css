@@ -31,6 +31,10 @@
     display: inline-flex;
 }
 
+.socialLinks a:active {
+    transform: scale(0.87);
+}
+
 .containerFooter p {
     font-size: 1.3rem;
     color: var(--paragraph-color);

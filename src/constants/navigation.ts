@@ -16,19 +16,19 @@ const navLinks: InternalLink[] = [
     text: "Accueil",
   },
   {
-    link: "/pages/about",
+    link: "/about",
     text: "À Propos",
   },
   {
-    link: "/pages/competences",
+    link: "/competences",
     text: "Mes compétences",
   },
   {
-    link: "/pages/portfolio",
+    link: "/portfolio",
     text: "Portfolio",
   },
   {
-    link: "/pages/defis",
+    link: "/defis",
     text: "Défis",
   },
 ];
