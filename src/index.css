@@ -12,19 +12,40 @@
     --i-color: #000000;
     --i-border-color: rgba(255, 255, 255, 0.2);
     --i-hover: #4D5A5D;
+
+    --glass-effect-border: rgba(255, 255, 255, 0.2);
+    --glass-effect-box-shadow: rgba(0, 0, 0, 0.1);
 }
 
 @font-face {
     font-family: 'Roboto-Bold';
-    src: url('./../public/police/Roboto_Condensed-Bold.ttf');
+    src: url('./assets/fonts/Roboto_Condensed-Bold.ttf');
 }
 
 @font-face {
     font-family: 'roboto-light';
-    src: url('./../public/police/Roboto-Light.ttf');
+    src: url('./assets/fonts/Roboto-Light.ttf');
 }
 
 @font-face {
     font-family: 'chery';
-    src: url('./../public/police/CherryBombOne-Regular.ttf');
+    src: url('./assets/fonts/CherryBombOne-Regular.ttf');
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    position: relative;
+}
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    z-index: -1;
+    background: url(./assets/img/backgrounds/bwca-day.png) center center / cover no-repeat;
+    transition: opacity 3s cubic-bezier(1, 0.5, 0.6, 1);
+    opacity: 1;
+    pointer-events: none;
 }

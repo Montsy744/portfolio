@@ -1,0 +1,105 @@
+.header {
+  background-color: transparent;
+  padding: 1.3rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 80%;
+  padding: 1.3rem;
+  background-color: var(--background-color-element);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px var(--glass-effect-box-shadow);
+  border: solid 1px var(--glass-effect-border);
+  transition: background-color 0.5s;
+}
+
+.controls {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  order: 1;
+}
+
+.menuToggle {
+  display: none;
+  flex-direction: column;
+  justify-content: center;
+  gap: 5px;
+  padding: 10px;
+  border: 0;
+  background: transparent;
+  cursor: pointer;
+}
+
+.menuToggle span {
+  display: block;
+  width: 25px;
+  height: 3px;
+  border-radius: 2px;
+  background-color: var(--liens);
+}
+
+.logoWrapper img {
+  width: 5rem;
+}
+
+.links {
+  display: flex;
+  align-items: center;
+  order: 0;
+}
+
+.links a {
+  padding: 1rem;
+  font-family: "Roboto-Bold";
+  font-size: 1.5rem;
+  text-decoration: none;
+  color: var(--liens);
+  transition: color 0.3s, transform 0.1s;
+}
+
+.links a:hover {
+  color: var(--liens-hover);
+}
+
+.links a:active {
+    transform: scale(0.87);
+}
+
+@media (max-width: 900px) {
+  .container {
+    flex-wrap: wrap;
+    width: 100%;
+  }
+
+  .controls {
+    width: 100%;
+    justify-content: space-between;
+  }
+
+  .menuToggle {
+    display: flex;
+  }
+
+  .links {
+    display: none;
+    flex-basis: 100%;
+    flex-direction: column;
+    padding-top: 1rem;
+    order: 1;
+  }
+
+  .links.isOpen {
+    display: flex;
+  }
+
+  .links a {
+    display: block;
+  }
+}

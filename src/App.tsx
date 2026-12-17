@@ -6,6 +6,7 @@ import {
 } from "react-router-dom";
 import { useEffect } from "react";
 import Home from "./pages/Home";
+import Header from "./components/common/Header";
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -22,11 +23,20 @@ function App() {
     <Router>
       <ScrollToTop />
 
+      <Header />
+
       <main className="app-main">
         <Routes>
           <Route path="/" element={<Home />} />
+          <Route path="/pages/about" element={<Home />} />
+          <Route path="/pages/competences" element={<Home />} />
+          <Route path="/pages/portfolio" element={<Home />} />
+          <Route path="/pages/defis" element={<Home />} />
         </Routes>
       </main>
+
+
+
     </Router>
   );
 }
