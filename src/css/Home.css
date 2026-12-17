@@ -11,12 +11,6 @@
   margin: 0 auto;
 }
 
-#mainAccueil {
-  margin: clamp(2rem, 8vh, 5rem) 0;
-  width: 100%;
-  text-align: center;
-}
-
 #containerMain {
   display: flex;
   align-items: center;
@@ -46,6 +40,10 @@
   border: solid 1px var(--glass-effect-border);
   border-radius: 10px;
   transition: transform 0.1s;
+}
+
+#containerPresentation p {
+  font-family: 'Roboto-light';
 }
 
 #containerPresentation > div {

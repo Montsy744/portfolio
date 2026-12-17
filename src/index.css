@@ -31,7 +31,7 @@
 
 @font-face {
   font-family: "chery";
-  src: url("./assets/fonts/CherryBombOne-Regular.ttf");
+  src: url("./assets/fonts/VarelaRound-Regular.ttf");
 }
 
 body {
@@ -51,6 +51,15 @@ body::before {
   transition: opacity 3s cubic-bezier(1, 0.5, 0.6, 1);
   opacity: 1;
   pointer-events: none;
+}
+
+main {
+  margin: clamp(1rem, 8vh, 3rem) 0;
+  width: 100%;
+  padding: 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
 }
 
 .underline-effect {
