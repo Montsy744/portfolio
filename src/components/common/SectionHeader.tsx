@@ -9,8 +9,8 @@ interface Props {
 const SectionHeader = ({ title, allLink }: Props) => {
   return (
     <div className={styles.mainHeader}>
-      <h1 className={styles.title}>{title}</h1>
-      <div className={styles.link}>
+      <h1 className={styles.title} data-gsap="header-title">{title}</h1>
+      <div className={styles.link} data-gsap="header-links">
         {allLink.map((link) => (
           <a key={link.anchor} href={link.anchor}>
             {link.description}
