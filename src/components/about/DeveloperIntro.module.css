@@ -27,7 +27,7 @@
   height: auto;
   padding: 20px;
   text-align: justify;
-  font-family: 'Roboto-light';
+  font-family: "Roboto-light";
 }
 
 .img {
@@ -52,4 +52,14 @@
   justify-content: center;
   align-items: center;
   margin: 50px;
+}
+
+@media (max-width: 900px) {
+  .Who {
+    display: block;
+  }
+
+  .img {
+    display: none;
+  }
 }
