@@ -1,3 +1,8 @@
+#mainAccueil {
+  margin: clamp(1rem, 8vh, 8rem) 0;
+}
+
+
 #containerImage {
   filter: drop-shadow(0 4px 8px var(--color-ombre-logo));
   flex: 0 1 45%;
@@ -30,17 +35,6 @@
   color: var(--text-color);
 }
 
-#btnPortfolio {
-  display: inline-block;
-  font-size: clamp(1.1rem, 2vw, 1.5rem);
-  color: var(--text-color);
-  padding: 10px 15px;
-  background-color: var(--background-color-element);
-  text-decoration: none;
-  border: solid 1px var(--glass-effect-border);
-  border-radius: 10px;
-  transition: transform 0.1s;
-}
 
 #containerPresentation p {
   font-family: 'Roboto-light';

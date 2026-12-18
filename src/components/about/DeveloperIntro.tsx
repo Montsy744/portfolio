@@ -1,0 +1,41 @@
+import styles from "./DeveloperIntro.module.css";
+import picture from "../../assets/img/photo/imgDessinMe.png";
+import RedirectButton from "../common/RedirectButton";
+
+const DeveloperIntro = () => {
+  return (
+    <div id="Who" className={styles.Who}>
+      <div className={styles.text}>
+        <h2>Hey, je suis Hugo Straseele</h2>
+        <p>
+          &#127891;&nbsp;&nbsp; Étudiant français en développement web, je me
+          spécialise dans le front-end avec une vraie passion pour tout ce qui
+          touche à l’expérience utilisateur. J’adore transformer des idées en
+          sites web concrets, beaux et efficaces.
+        </p>
+        <p>
+          🗺️&nbsp;&nbsp; Que ce soit pour créer des interfaces modernes, rendre
+          un site fluide ou optimiser l’accessibilité, je mets un point
+          d’honneur à coder propre et à respecter les bonnes pratiques du web.
+        </p>
+        <p>
+          🚀&nbsp;&nbsp; Curieux et motivé, je suis toujours partant pour
+          relever de nouveaux défis, découvrir des technos, et continuer à
+          progresser dans ce domaine qui bouge non-stop.
+        </p>
+        <div className={styles.contactBtn}>
+          <RedirectButton
+            text="Contactez-moi"
+            link="mailto:hugostraseele.ohmycode@gmail.com?subject=Demande%20de%20Contact"
+            external
+          />
+        </div>
+      </div>
+      <div className={styles.img}>
+        <img src={picture} alt="dessin de moi" />
+      </div>
+    </div>
+  );
+};
+
+export default DeveloperIntro;

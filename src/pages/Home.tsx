@@ -1,6 +1,6 @@
-import { Link } from "react-router-dom";
 import logo from "../assets/img/logo/logo-removebg.png";
 import "./../css/Home.css";
+import RedirectButton from "../components/common/RedirectButton";
 
 const Home = () => {
   return (
@@ -15,7 +15,7 @@ const Home = () => {
             digitales uniques.
           </p>
           <div>
-            <Link to="/portfolio" id="btnPortfolio">Voir mon portfolio</Link>
+            <RedirectButton text="Voir mon portfolio" link="/portfolio" />
           </div>
         </div>
       </div>

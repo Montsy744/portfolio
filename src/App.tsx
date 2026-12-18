@@ -6,8 +6,8 @@ import {
 } from "react-router-dom";
 import { useEffect } from "react";
 import Home from "./pages/Home";
-import Header from "./components/common/Header";
-import Footer from "./components/common/Footer";
+import Header from "./components/app/Header";
+import Footer from "./components/app/Footer";
 import About from "./pages/About";
 
 const ScrollToTop = () => {

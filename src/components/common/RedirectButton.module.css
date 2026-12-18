@@ -1,0 +1,20 @@
+.btn {
+  display: inline-block;
+  font-size: clamp(1.1rem, 2vw, 1.5rem);
+  font-family: "chery";
+  color: var(--text-color);
+  padding: 10px 15px;
+  background-color: var(--background-color-element);
+  text-decoration: none;
+  border: solid 1px var(--btn-border-color);
+  border-radius: 10px;
+  transition: transform 0.1s;
+}
+
+.btn:hover {
+  background-color: transparent;
+}
+
+.btn:active {
+  transform: scale(0.87);
+}

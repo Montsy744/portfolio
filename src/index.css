@@ -17,6 +17,9 @@
 
   --glass-effect-border: rgba(255, 255, 255, 0.2);
   --glass-effect-box-shadow: rgba(0, 0, 0, 0.1);
+
+  --btn-border-color: #07304F;
+  
 }
 
 @font-face {
@@ -54,12 +57,12 @@ body::before {
 }
 
 main {
-  margin: clamp(1rem, 8vh, 3rem) 0;
   width: 100%;
   padding: 15px;
   display: flex;
   align-items: center;
   justify-content: center;
+  flex-direction: column;
 }
 
 .underline-effect {
