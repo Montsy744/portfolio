@@ -5,11 +5,6 @@
 }
 
 .text {
-  padding: 20px;
-  background-color: var(--background-color-element);
-  border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  border: solid 1px var(--border-color-element);
   color: var(--colorText);
   font-size: 1.4rem;
   display: flex;
@@ -27,16 +22,13 @@
   height: auto;
   padding: 20px;
   text-align: justify;
+  hyphens: auto;
   font-family: "Roboto-light";
 }
 
 .img {
   grid-column: 2;
   padding: 30px 0px;
-  background-color: var(--background-color-element);
-  border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  border: solid 1px var(--border-color-element);
   display: flex;
   align-items: center;
   justify-content: center;

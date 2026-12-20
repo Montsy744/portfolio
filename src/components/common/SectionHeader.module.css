@@ -3,11 +3,6 @@
   text-align: center;
   width: 80%;
   font-size: 1.3rem;
-  padding: 20px;
-  background-color: var(--background-color-element);
-  border-radius: 10px;
-  box-shadow: 0 4px 8px var(--glass-effect-box-shadow);
-  border: solid 1px var(--glass-effect-border);
   color: var(--colorText);
 }
 

@@ -8,11 +8,14 @@
   text-decoration: none;
   border: solid 1px var(--btn-border-color);
   border-radius: 10px;
-  transition: transform 0.1s;
+  transition: background 0.25s, border-color 0.25s, transform 0.25s;
 }
 
 .btn:hover {
-  background-color: transparent;
+  background: var(--accent);
+  border-color: var(--accent);
+  color: #ffffff; 
+  transform: translateY(-2px);
 }
 
 .btn:active {

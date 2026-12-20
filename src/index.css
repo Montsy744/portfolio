@@ -5,18 +5,19 @@
 }
 
 :root {
-  --background-color-element: rgba(255, 255, 255, 0.3);
+
+  --background-color-element: rgba(255, 255, 255, 0.45);
+  --glass-effect-border: rgba(139, 92, 246, 0.25);
+  --glass-effect-box-shadow: rgba(7, 48, 79, 0.12);
   --text-color: #000000;
   --color-ombre-logo: rgba(0, 0, 0, 0.3);
+  --accent: #059669;
   --liens: #000000;
   --liens-hover: #4d5a5d;
   --paragraph-color: #000000;
   --i-color: #000000;
   --i-border-color: rgba(255, 255, 255, 0.2);
   --i-hover: #4d5a5d;
-
-  --glass-effect-border: rgba(255, 255, 255, 0.2);
-  --glass-effect-box-shadow: rgba(0, 0, 0, 0.1);
 
   --btn-border-color: #07304F;
   
@@ -48,11 +49,8 @@ body::before {
   content: "";
   position: fixed;
   inset: 0;
-  z-index: -1;
-  background: url(./assets/img/backgrounds/bwca-day.png) center center / cover
-    no-repeat;
-  transition: opacity 3s cubic-bezier(1, 0.5, 0.6, 1);
-  opacity: 1;
+  z-index: -2;
+  background: radial-gradient(ellipse at 20% 20%, #eaf6ff 0%, #cfe3f1 45%, #a9c7dc 100%);
   pointer-events: none;
 }
 
@@ -63,6 +61,16 @@ main {
   align-items: center;
   justify-content: center;
   flex-direction: column;
+}
+
+.card {
+  padding: 20px;
+  background-color: var(--background-color-element);
+  border-radius: 10px;
+  box-shadow: 0 4px 12px var(--glass-effect-box-shadow);
+  border: 1px solid var(--glass-effect-border);
+  -webkit-backdrop-filter: blur(5px) saturate(140%);
+  backdrop-filter: blur(5px) saturate(140%);
 }
 
 .underline-effect {

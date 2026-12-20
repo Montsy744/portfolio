@@ -5,7 +5,7 @@ import RedirectButton from "../common/RedirectButton";
 const DeveloperIntro = () => {
   return (
     <div id="Who" className={styles.Who}>
-      <div className={styles.text} data-gsap="intro-text">
+      <div className={`${styles.text} card`} data-gsap="intro-text">
         <h2>Hey, je suis Hugo Straseele</h2>
         <p>
           &#127891;&nbsp;&nbsp; Étudiant français en développement web, je me
@@ -31,7 +31,7 @@ const DeveloperIntro = () => {
           />
         </div>
       </div>
-      <div className={styles.img} data-gsap="intro-img">
+      <div className={`${styles.img} card `} data-gsap="intro-img">
         <img src={picture} alt="dessin de moi" />
       </div>
     </div>

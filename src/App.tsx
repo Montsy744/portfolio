@@ -9,6 +9,7 @@ import Home from "./pages/Home";
 import Header from "./components/app/Header";
 import Footer from "./components/app/Footer";
 import About from "./pages/About";
+import ParticlesBackground from "./components/app/ParticlesBackground";
 
 const ScrollToTop = () => {
   const { pathname } = useLocation();
@@ -24,6 +25,7 @@ function App() {
   return (
     <Router>
       <ScrollToTop />
+      <ParticlesBackground />
 
       <Header />
 
