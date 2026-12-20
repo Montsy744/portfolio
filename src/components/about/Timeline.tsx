@@ -47,7 +47,7 @@ const Timeline = ({
         };
 
         const itemEls = Array.from(
-          root.querySelectorAll<HTMLElement>("[data-timeline-item]")
+          root.querySelectorAll<HTMLElement>("[data-timeline-item]"),
         );
 
         const dotCenter = (item: HTMLElement) => {
@@ -119,12 +119,12 @@ const Timeline = ({
                 duration: 0.7,
                 ease: "power3.out",
               },
-              "-=0.2"
+              "-=0.2",
             );
         });
 
         return cleanup;
-      }
+      },
     );
 
     let cancelled = false;
@@ -140,11 +140,11 @@ const Timeline = ({
 
   return (
     <section
+      id="Timeline"
       className={styles.timeline}
       ref={rootRef}
       aria-labelledby="timelineTitle"
     >
-
       <CardTitle text={title} haveGoTopBtn={true} />
 
       <div className={styles.body} ref={bodyRef}>
