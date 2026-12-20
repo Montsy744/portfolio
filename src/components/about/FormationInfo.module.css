@@ -16,7 +16,7 @@
 }
 
 .imgLogoFormation {
-  width: 80%;
+  width: 60%;
 }
 
 .text {
@@ -27,11 +27,6 @@
 
   color: var(--colorText);
   font-size: 1.3rem;
-}
-
-.text h2 {
-  margin: 20px;
-  text-align: center;
 }
 
 .text p {

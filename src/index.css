@@ -5,7 +5,6 @@
 }
 
 :root {
-
   --background-color-element: rgba(255, 255, 255, 0.45);
   --glass-effect-border: rgba(139, 92, 246, 0.25);
   --glass-effect-box-shadow: rgba(7, 48, 79, 0.12);
@@ -19,8 +18,7 @@
   --i-border-color: rgba(255, 255, 255, 0.2);
   --i-hover: #4d5a5d;
 
-  --btn-border-color: #07304F;
-  
+  --btn-border-color: #07304f;
 }
 
 @font-face {
@@ -50,7 +48,12 @@ body::before {
   position: fixed;
   inset: 0;
   z-index: -2;
-  background: radial-gradient(ellipse at 20% 20%, #eaf6ff 0%, #cfe3f1 45%, #a9c7dc 100%);
+  background: radial-gradient(
+    ellipse at 20% 20%,
+    #eaf6ff 0%,
+    #cfe3f1 45%,
+    #a9c7dc 100%
+  );
   pointer-events: none;
 }
 
@@ -71,6 +74,15 @@ main {
   border: 1px solid var(--glass-effect-border);
   -webkit-backdrop-filter: blur(5px) saturate(140%);
   backdrop-filter: blur(5px) saturate(140%);
+}
+
+.defaultText {
+  padding: 20px;
+  color: var(--text-color);
+  text-align: justify;
+  hyphens: auto;
+  font-size: 1.4rem;
+  font-family: "Roboto-light";
 }
 
 .underline-effect {

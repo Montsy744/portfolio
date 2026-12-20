@@ -12,14 +12,7 @@
 }
 
 .text p {
-  color: var(--colorText);
   grid-column: 1;
-  height: auto;
-  padding: 20px;
-  text-align: justify;
-  font-size: 1.4rem;
-  hyphens: auto;
-  font-family: "Roboto-light";
 }
 
 .img {

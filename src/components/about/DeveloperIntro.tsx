@@ -8,18 +8,18 @@ const DeveloperIntro = () => {
     <div id="Who" className={styles.Who}>
       <div className={`${styles.text} card`} data-gsap="intro-text">
         <CardTitle text="Hey, je suis Hugo Straseele" />
-        <p>
+        <p className="defaultText">
           &#127891;&nbsp;&nbsp; Étudiant français en développement web, je me
           spécialise dans le front-end avec une vraie passion pour tout ce qui
           touche à l’expérience utilisateur. J’adore transformer des idées en
           sites web concrets, beaux et efficaces.
         </p>
-        <p>
+        <p className="defaultText">
           🗺️&nbsp;&nbsp; Que ce soit pour créer des interfaces modernes, rendre
           un site fluide ou optimiser l’accessibilité, je mets un point
           d’honneur à coder propre et à respecter les bonnes pratiques du web.
         </p>
-        <p>
+        <p className="defaultText">
           🚀&nbsp;&nbsp; Curieux et motivé, je suis toujours partant pour
           relever de nouveaux défis, découvrir des technos, et continuer à
           progresser dans ce domaine qui bouge non-stop.
