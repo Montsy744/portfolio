@@ -7,37 +7,12 @@
   margin: 20px 0px;
 }
 
-#Apropos2imgHaut {
-  grid-column-start: 1;
-  grid-row-start: 1;
-
-  padding: 20px;
-  background-color: var(--background-color-element);
-  border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
-  border: solid 1px var(--border-color-element);
-  color: var(--colorText);
-  font-size: 1.3rem;
-}
-
-#Apropos2imgBas {
-  grid-column-start: 1;
-  grid-row-start: 2;
-
-  padding: 20px;
-  background-color: var(--background-color-element);
-  border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
-  border: solid 1px var(--border-color-element);
-  color: var(--colorText);
-  font-size: 1.3rem;
-}
-
-#Apropos2imgBas,
-#Apropos2imgHaut {
+.img {
   display: flex;
   align-items: center;
   justify-content: center;
+  color: var(--colorText);
+  font-size: 1.3rem;
 }
 
 .imgLogoFormation {
@@ -73,10 +48,6 @@
   justify-content: center;
   align-items: center;
 
-  padding: 20px;
-  border: solid 2px var(--border-color-element);
-  border-radius: 10px;
-  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
   color: var(--colorText);
   font-size: 1.3rem;
 }

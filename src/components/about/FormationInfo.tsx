@@ -6,29 +6,29 @@ const FormationInfo = () => {
     return (
         
         <div id="Formation" className={ styles.Formation }>
-                <div id="Apropos2imgHaut">
+                <div id="Apropos2imgHaut" className={`card ${styles.img}`}>
                     <img 
                         src={ logoIUT } 
                         alt="logo de l'IUT A de lille" 
-                        className="imgLogoFormation"
+                        className={ styles.imgLogoFormation }
                     />
                 </div>
-                <div id="Apropos2imgBas">
+                <div id="Apropos2imgBas" className={`card ${styles.img}`}>
                     <img 
                         src={ logoUnivLille } 
                         alt="logo de l'université de lille" 
-                        className="imgLogoFormation"
+                        className={ styles.imgLogoFormation }
                     />
                 </div>
                 <div className={`${ styles.text } card`}>
                     <h2>Ma formation <a href="#" className="home"><i className="fa-solid fa-house"></i></a></h2>
                     <p>Je suis actuellement en BUT Informatique, un diplôme en 3 ans qui me permet de développer des compétences solides en développement et en gestion de projets tech. J'aime particulièrement l'approche pratique de cette formation avec beaucoup de projets concrets et des stages en entreprise. <a href="https://dossier.parcoursup.fr/Candidats/public/fiches/afficherFicheFormation?g_ta_cod=6888" target="_blank">Voir le site officiel</a> </p>
                     <div className={ styles.blocInfos }>
-                        <div className={ styles.blocInfo }>
+                        <div className={` ${styles.blocInfo} card `}>
                             <h3>3 ans</h3>
                             <p>de formation</p>
                         </div>
-                        <div className={ styles.blocInfo }>
+                        <div className={` ${styles.blocInfo} card `}>
                             <h3>22-26</h3>
                             <p>semaines de stage</p>
                         </div>
