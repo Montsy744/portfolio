@@ -35,6 +35,38 @@
   margin: 50px;
 }
 
+.aboutPointContainer {
+  margin: 3rem 0;
+}
+
+.aboutPoint {
+  display: flex;
+  align-items: flex-start;
+  gap: 16px;
+  margin: 24px;
+}
+
+.aboutIcon {
+  flex-shrink: 0;
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: 12px;
+  background: rgba(5, 150, 105, 0.12);
+  color: var(--accent);
+  transition: background 0.25s, color 0.25s;
+}
+
+.aboutPoint:hover .about-icon {
+  background: var(--accent);
+  color: #fff;
+}
+
+.aboutPoint p {
+  padding: 0;
+}
+
 @media (max-width: 900px) {
   .Who {
     display: block;
