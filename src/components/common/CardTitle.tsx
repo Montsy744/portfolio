@@ -1,3 +1,4 @@
+import { Home } from "lucide-react";
 import styles from "./CardTitle.module.css";
 
 interface Props {
@@ -17,7 +18,7 @@ const CardTitle = ({ text, haveGoTopBtn = false, onGoTop }: Props) => {
           onClick={onGoTop ?? (() => window.scrollTo({ top: 0, behavior: "smooth" }))}
           aria-label="Go to top"
         >
-          <i className="fa-solid fa-house" aria-hidden="true" />
+          <Home aria-hidden="true" />
         </button>
       )}
     </div>

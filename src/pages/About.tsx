@@ -7,6 +7,7 @@ import SectionHeader from "../components/common/SectionHeader";
 import { allAboutAnchor } from "../constants/navigation";
 import "./../css/About.css";
 import FormationInfo from "../components/about/FormationInfo";
+import Timeline from "../components/about/Timeline";
 
 gsap.registerPlugin(ScrollTrigger);
 
@@ -74,6 +75,7 @@ const About = () => {
       <div id="aboutContainer">
         <DeveloperIntro />
         <FormationInfo />
+        <Timeline />
       </div>
     </main>
   );
