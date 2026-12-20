@@ -75,4 +75,10 @@
   .img {
     display: none;
   }
+
+  .aboutPoint {
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+  }
 }
