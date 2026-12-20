@@ -1,0 +1,94 @@
+.Formation {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: repeat(2, 1fr);
+  gap: 8px;
+
+  margin: 20px 0px;
+}
+
+#Apropos2imgHaut {
+  grid-column-start: 1;
+  grid-row-start: 1;
+
+  padding: 20px;
+  background-color: var(--background-color-element);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+  border: solid 1px var(--border-color-element);
+  color: var(--colorText);
+  font-size: 1.3rem;
+}
+
+#Apropos2imgBas {
+  grid-column-start: 1;
+  grid-row-start: 2;
+
+  padding: 20px;
+  background-color: var(--background-color-element);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border: solid 1px var(--border-color-element);
+  color: var(--colorText);
+  font-size: 1.3rem;
+}
+
+#Apropos2imgBas,
+#Apropos2imgHaut {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.imgLogoFormation {
+  width: 80%;
+}
+
+.text {
+  grid-column: span 2 / span 2;
+  grid-row: span 2 / span 2;
+  grid-column-start: 2;
+  grid-row-start: 1;
+
+  padding: 20px;
+  background-color: var(--background-color-element);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  border: solid 1px var(--border-color-element);
+  color: var(--colorText);
+  font-size: 1.3rem;
+}
+
+.text h2 {
+  margin: 20px;
+  text-align: center;
+}
+
+.text p {
+  text-align: justify;
+}
+
+.text p a {
+  color: var(--colorText);
+}
+
+.blocInfo {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+  border: solid 2px var(--border-color-element);
+  border-radius: 10px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+  color: var(--colorText);
+  font-size: 1.3rem;
+}
+
+.blocInfos {
+  display: flex;
+  margin-top: 50px;
+  justify-content: space-around;
+  align-items: center;
+}
