@@ -1,12 +1,13 @@
 import styles from "./DeveloperIntro.module.css";
 import picture from "../../assets/img/photo/imgDessinMe.png";
 import RedirectButton from "../common/RedirectButton";
+import CardTitle from "../common/CardTitle";
 
 const DeveloperIntro = () => {
   return (
     <div id="Who" className={styles.Who}>
       <div className={`${styles.text} card`} data-gsap="intro-text">
-        <h2>Hey, je suis Hugo Straseele</h2>
+        <CardTitle text="Hey, je suis Hugo Straseele" />
         <p>
           &#127891;&nbsp;&nbsp; Étudiant français en développement web, je me
           spécialise dans le front-end avec une vraie passion pour tout ce qui

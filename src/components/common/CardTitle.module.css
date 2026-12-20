@@ -1,0 +1,30 @@
+.wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.title,
+.goTopBtn {
+    font-size: 1.7rem;
+    font-family: "Roboto-Bold";
+}
+
+.title {
+    color: var(--colorText);
+}
+
+.goTopBtn {
+    color: var(--i-color);
+    background-color: transparent;
+    border: none;
+    cursor: pointer;
+}
+
+.goTopBtn:hover {
+    color: var(--i-hover)
+}
+
+.goTopBtn:active {
+  transform: scale(0.87);
+}

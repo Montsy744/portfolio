@@ -25,7 +25,7 @@ const Home = () => {
             y: 18,
             duration: 0.6,
           },
-          "-=0.35"
+          "-=0.35",
         )
         .from(
           "#containerPresentation > div",
@@ -34,10 +34,10 @@ const Home = () => {
             y: 14,
             duration: 0.5,
           },
-          "-=0.3"
+          "-=0.3",
         );
     },
-    { scope: containerRef }
+    { scope: containerRef },
   );
 
   return (
