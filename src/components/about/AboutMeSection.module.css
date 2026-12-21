@@ -1,0 +1,54 @@
+.wrapper {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  grid-template-rows: auto 1fr 1fr;
+  gap: 20px;
+}
+
+.title {
+  grid-column: span 2 / span 2;
+}
+
+.personality {
+  grid-row: span 3 / span 3;
+  grid-column-start: 3;
+  grid-row-start: 1;
+}
+
+.personality img {
+  width: 100%;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px var(--glass-effect-box-shadow);
+  border: 1px solid var(--glass-effect-border);
+  margin: 1rem 0;
+}
+
+.whatILike {
+  grid-column: span 2 / span 2;
+  grid-row: span 2 / span 2;
+  grid-column-start: 1;
+  grid-row-start: 2;
+
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.personality p,
+.whatILike p {
+  font-family: "Roboto-light", serif;
+  text-align: justify;
+  margin: 1rem 0;
+  color: var(--colorText);
+  font-size: 1.3rem;
+}
+
+.personality h3,
+.whatILike h3 {
+  font-family: "Roboto-light", serif;
+  font-weight: 900;
+  text-align: center;
+  margin: 1rem 0;
+  color: var(--colorText);
+  font-size: 1.5rem;
+}
