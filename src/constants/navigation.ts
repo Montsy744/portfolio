@@ -86,4 +86,19 @@ const allAboutAnchor: AnchorLink[] = [
   },
 ];
 
-export { navLinks, legalLink, footerRedirectionLinks, allAboutAnchor };
+const allCompetencesAnchor: AnchorLink[] = [
+  {
+    anchor: "#Info",
+    description: "Compétences informatiques"
+  },
+  {
+    anchor: "#Framework",
+    description: "Mes frameworks"
+  },
+  {
+    anchor: "#SoftSkills",
+    description: " Mes soft skills"
+  }
+]
+
+export { navLinks, legalLink, footerRedirectionLinks, allAboutAnchor, allCompetencesAnchor };

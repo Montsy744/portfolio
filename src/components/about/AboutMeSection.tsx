@@ -4,7 +4,7 @@ import CardTitle from "../common/CardTitle";
 
 const AboutMeSection = () => {
   const likeText = [
-    " En dehors du code, j’ai plein de passions qui nourrissent ma créativité et ma façon de penser.",
+    "En dehors du code, j’ai plein de passions qui nourrissent ma créativité et ma façon de penser.",
     "Les jeux vidéo occupent une grosse place dans mon quotidien — j’adore analyser les mécaniques, les univers, et ce qu’ils peuvent m’apprendre en termes d’interaction et de design.",
     "Côté lecture, je suis fan de Stephen King pour ses ambiances sombres, et de Harry Potter pour l’imaginaire et la nostalgie.",
     "Et bien sûr, la musique m’accompagne tout le temps, surtout quand je code. Un bon son et je rentre dans ma bulle de concentration.",

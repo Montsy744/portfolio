@@ -1,0 +1,9 @@
+#competencesWrapper {
+    width: 80%;
+}
+
+@media (max-width: 900px) {
+  #competencesWrapper {
+    width: 100%;
+}
+}

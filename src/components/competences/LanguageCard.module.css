@@ -1,0 +1,49 @@
+.skilsItem {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-direction: column;
+  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
+  padding: 5px;
+}
+
+.containerLogo {
+  position: relative;
+  width: 220px;
+  height: 220px;
+}
+
+.skilsItem p {
+  position: relative;
+  z-index: 3;
+  font-family: "cheryl", sans-serif;
+  font-size: 2rem;
+  text-align: center;
+  margin-top: 20px;
+}
+
+.bg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  z-index: 1;
+  opacity: var(--opacite, 0.6);
+}
+
+.devant {
+  position: absolute;
+  bottom: -15px;
+  right: 0;
+  width: 80px;
+  height: 80px;
+  object-fit: contain;
+  z-index: 2;
+  transition: transform 0.2s, filter 0.2s;
+}
+
+.containerLogo:hover .devant {
+  transform: scale(1.2) rotate(-5deg);
+  filter: drop-shadow(0 4px 8px var(--border-i-hover));
+}
