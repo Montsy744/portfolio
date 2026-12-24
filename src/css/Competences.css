@@ -2,6 +2,18 @@
     width: 80%;
 }
 
+.infoWrapper {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-evenly;
+  align-items: center;
+  margin: 2rem 0;
+}
+
+.infoWrapper div {
+  margin: 1rem;
+}
+
 @media (max-width: 900px) {
   #competencesWrapper {
     width: 100%;

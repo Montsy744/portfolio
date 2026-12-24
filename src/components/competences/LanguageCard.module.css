@@ -1,49 +1,27 @@
 .skilsItem {
-  display: flex;
-  justify-content: center;
+  display: inline-flex;
   align-items: center;
-  flex-direction: column;
-  filter: drop-shadow(0 4px 8px rgba(0, 0, 0, 0.2));
-  padding: 5px;
+  gap: 12px;
+  padding: 12px 18px;
+  background-color: var(--background-color-element);
+  border: 1px solid var(--border-color-element);
+  border-radius: 10px;
+  color: var(--colorText);
+  transition: border-color 0.2s, transform 0.2s;
 }
 
-.containerLogo {
-  position: relative;
-  width: 220px;
-  height: 220px;
+.skilsItem:hover {
+  border-color: var(--border-i-hover);
+  transform: translateY(-2px);
 }
 
-.skilsItem p {
-  position: relative;
-  z-index: 3;
-  font-family: "cheryl", sans-serif;
-  font-size: 2rem;
-  text-align: center;
-  margin-top: 20px;
-}
-
-.bg {
-  position: absolute;
-  inset: 0;
-  width: 100%;
-  height: 100%;
+.logo {
+  width: 28px;
+  height: 28px;
   object-fit: contain;
-  z-index: 1;
-  opacity: var(--opacite, 0.6);
 }
 
-.devant {
-  position: absolute;
-  bottom: -15px;
-  right: 0;
-  width: 80px;
-  height: 80px;
-  object-fit: contain;
-  z-index: 2;
-  transition: transform 0.2s, filter 0.2s;
-}
-
-.containerLogo:hover .devant {
-  transform: scale(1.2) rotate(-5deg);
-  filter: drop-shadow(0 4px 8px var(--border-i-hover));
+.name {
+  font-family: "JetBrains Mono", ui-monospace, monospace;
+  font-size: 0.95rem;
 }

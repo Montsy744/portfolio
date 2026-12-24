@@ -23,6 +23,10 @@ const competencesData: CompetencesImg[] = [
         image: javascriptImage
     },
     {
+        name: "TypeScript",
+        image: typescriptImage
+    },
+    {
         name: "Java",
         image: javaImage
     },
@@ -41,10 +45,6 @@ const competencesData: CompetencesImg[] = [
     {
         name: "python",
         image: pythonImage
-    },
-    {
-        name: "TypeScript",
-        image: typescriptImage
     }
     
 ]
