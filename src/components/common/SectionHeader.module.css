@@ -27,3 +27,10 @@
 .link a:active {
   transform: scale(0.87);
 }
+
+
+@media (max-width: 900px) {
+  .mainHeader {
+    width: 100%;
+  }
+}
