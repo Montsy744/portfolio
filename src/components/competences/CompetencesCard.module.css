@@ -1,6 +1,24 @@
+.wrapper {
+  padding: 3rem 1.5rem;
+}
+
 .skilsWrapper {
-    display: grid;
-    grid-template-columns: repeat(3, 1fr);
-    grid-template-rows: repeat(3, 1fr);
-    gap: 100px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+  gap: 16px;
+  margin-top: 2rem;
+  color: var(--colorText);
+}
+
+.domain {
+  padding: 24px;
+  background-color: var(--background-color-element);
+  border: 1px solid var(--border-color-element);
+  border-top: 5px solid;
+  border-radius: 16px;
+}
+
+.domainTitle {
+  margin-bottom: 16px;
+  font-size: 1.15rem;
 }

@@ -1,7 +1,7 @@
 import "./../css/Competences.css";
 import SectionHeader from "../components/common/SectionHeader";
 import CompetencesCard from "../components/competences/CompetencesCard";
-import { competencesData } from "../constants/competences";
+import { competencesData, frameworkData } from "../constants/competences";
 import { allCompetencesAnchor } from "../constants/navigation";
 import LanguageCard from "../components/competences/LanguageCard";
 import CardTitle from "../components/common/CardTitle";
@@ -16,7 +16,7 @@ const Competences = () => {
 
       <div id="competencesWrapper">
         <div id="Info">
-          <CardTitle text="Langages et outils" />
+          <CardTitle text="Langages, outils et système d'exploitation" />
           <div className="infoWrapper">
             {competencesData.map((picture, index) => (
               <LanguageCard key={index} image={picture.image} name={picture.name} />
@@ -25,9 +25,10 @@ const Competences = () => {
           
         </div>
         <CompetencesCard
-          id="Info"
-          title="Mes Compétences"
-          allPictures={competencesData}
+          id="Framework"
+          title="Framework, bibliothèque et SGBD"
+          allPictures={frameworkData}
+          needBtnGoTop={true}
         />
       </div>
     </main>
