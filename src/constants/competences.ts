@@ -11,15 +11,22 @@ import sqlImage from "../assets/img/stack/sql.png"
 import typescriptImage from "../assets/img/stack/TypeScript.png"
 import cImage from "../assets/img/stack/c.png"
 import linuxImage from "../assets/img/stack/linux.png"
+import windowsImage from "../assets/img/stack/windows.png"
 import viteImage from "../assets/img/stack/vite.png"
 
 import reactImage from "../assets/img/framework/REACT.png"
+import vueImage from "../assets/img/framework/vue.png"
 import tailwindImage from "../assets/img/framework/tailwindCss.png"
+import daisyUIImage from "../assets/img/framework/DaisyUI.png"
 import nodeImage from "../assets/img/framework/nodeJS.png"
 import threeImage from "../assets/img/framework/threejs.png"
+import gsapImage from "../assets/img/framework/GSAP.png"
 import jdbcImage from "../assets/img/framework/jdbc.png"
 import jeeImage from "../assets/img/framework/JEE.png"
-
+import springImage from "../assets/img/framework/spring.png"
+import springBootImage from "../assets/img/framework/springBoot.png"
+import psqlImage from "../assets/img/framework/psql.png"
+import sqliteImage from "../assets/img/framework/sqlite.png"
 
 const competencesData: CompetencesImg[] = [
     
@@ -72,17 +79,29 @@ const competencesData: CompetencesImg[] = [
     {
         name: "linux",
         image: linuxImage
+    },
+
+    {
+        name: "windows",
+        image: windowsImage
     }
     
 ]
 
 const frameworkData: CompetencesImg[] = [
   { name: "React", image: reactImage, domain: "Interface" },
+  { name: "Vue", image: vueImage, domain: "Interface" },
   { name: "Tailwind CSS", image: tailwindImage, domain: "Interface" },
+  { name: "Daisy UI", image: daisyUIImage, domain: "Interface" },
+  { name: "Spring", image: springImage, domain: "Serveur et données" },
+  { name: "Spring Boot", image: springBootImage, domain: "Serveur et données" },
+  { name: "Postgresql", image: psqlImage, domain: "Serveur et données" },
+  { name: "SQLite", image: sqliteImage, domain: "Serveur et données" },
   { name: "Node.js", image: nodeImage, domain: "Serveur et données" },
   { name: "Java EE", image: jeeImage, domain: "Serveur et données" },
-  { name: "JDBC", image: jdbcImage, domain: "Serveur et données" },
-  { name: "Three.js", image: threeImage, domain: "3D" },
+  /*{ name: "JDBC", image: jdbcImage, domain: "Serveur et données" },*/
+  { name: "Three.js", image: threeImage, domain: "3D et animation" },
+  { name: "GSAP", image: gsapImage, domain: "3D et animation" },
 ];
 
 export { competencesData, frameworkData}

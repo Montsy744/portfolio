@@ -13,7 +13,7 @@ interface Props {
 const domains: { name: Domain; color: string }[] = [
   { name: "Interface", color: "#2563eb" },
   { name: "Serveur et données", color: "#c2410c" },
-  { name: "3D", color: "#6d28d9" },
+  { name: "3D et animation", color: "#6d28d9" },
 ];
 
 const CompetencesCard = ({
