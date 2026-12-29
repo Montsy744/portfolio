@@ -104,4 +104,15 @@ const frameworkData: CompetencesImg[] = [
   { name: "GSAP", image: gsapImage, domain: "3D et animation" },
 ];
 
-export { competencesData, frameworkData}
+const softSkillsData: CompetencesImg[] = [
+    { name: "Travail en équipe" },
+    { name: "Communication" },
+    { name: "Créativité" },
+    { name: "Esprit d’analyse" },
+    { name: "Gestion du temps" },
+    { name: "Adaptabilité" },
+    { name: "Apprentissage continu" },
+    { name: "Sens des responsabilités" },
+]
+
+export { competencesData, frameworkData, softSkillsData }

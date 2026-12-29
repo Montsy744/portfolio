@@ -14,6 +14,10 @@
   margin: 1rem;
 }
 
+#SoftSkills {
+  margin: 2rem 0;
+}
+
 @media (max-width: 900px) {
   #competencesWrapper {
     width: 100%;

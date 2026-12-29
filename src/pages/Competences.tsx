@@ -1,7 +1,7 @@
 import "./../css/Competences.css";
 import SectionHeader from "../components/common/SectionHeader";
 import CompetencesCard from "../components/competences/CompetencesCard";
-import { competencesData, frameworkData } from "../constants/competences";
+import { competencesData, frameworkData, softSkillsData } from "../constants/competences";
 import { allCompetencesAnchor } from "../constants/navigation";
 import LanguageCard from "../components/competences/LanguageCard";
 import CardTitle from "../components/common/CardTitle";
@@ -30,6 +30,15 @@ const Competences = () => {
           allPictures={frameworkData}
           needBtnGoTop={true}
         />
+        <div id="SoftSkills">
+          <CardTitle text="Soft skills" haveGoTopBtn={true} />
+          <div className="infoWrapper">
+            {softSkillsData.map((picture, index) => (
+              <LanguageCard key={index} name={picture.name} />
+            ))}
+          </div>
+          
+        </div>
       </div>
     </main>
   );
