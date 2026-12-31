@@ -7,26 +7,57 @@ import LanguageCard from "../components/competences/LanguageCard";
 import CardTitle from "../components/common/CardTitle";
 import { useRef } from "react";
 import gsap from "gsap";
+import { ScrollTrigger } from "gsap/ScrollTrigger";
 import { useGSAP } from "@gsap/react";
 
+gsap.registerPlugin(useGSAP, ScrollTrigger);
+
 const Competences = () => {
-
   const pageRef = useRef<HTMLElement>(null);
-  
-  useGSAP(() => {
-    const q = gsap.utils.selector(pageRef);
-    const tl = gsap.timeline({ defaults: {ease: "power3.out"}})
 
-    tl.from(q('#Info .infoWrapper [data-gsap="competences-card"]'), {
-      opacity: 0,
-        scale: 0.9,
-        y: 20,
-        duration: 0.7,
+  useGSAP(
+    () => {
+      const headerTl = gsap.timeline({ defaults: { ease: "power3.out" } });
+
+      headerTl
+        .from('[data-gsap="header-title"]', {
+          opacity: 0,
+          y: 20,
+          duration: 0.6,
+          clearProps: "transform",
+        })
+        .from(
+          '[data-gsap="header-links"] a',
+          {
+            opacity: 0,
+            y: 12,
+            duration: 0.45,
+            stagger: 0.08,
+            clearProps: "transform",
+          },
+          "-=0.35"
+        );
+
+      gsap.utils.toArray<HTMLElement>(".infoWrapper").forEach((wrapper) => {
+        gsap.from(wrapper.querySelectorAll('[data-gsap="competences-card"]'), {
+          opacity: 0,
+          scale: 0.9,
+          y: 20,
+          duration: 0.1,
+          ease: "power3.out",
+          stagger: 0.1,
+          clearProps: "transform",
+          scrollTrigger: {
+            trigger: wrapper,
+            start: "top 80%",
+            end: "bottom 15%",
+            toggleActions: "play reverse play reverse",
+          },
+        });
+      });
     },
-    "-=0.35",)
-  },
-  { scope: pageRef })
-
+    { scope: pageRef }
+  );
 
   return (
     <main ref={pageRef}>
@@ -39,26 +70,26 @@ const Competences = () => {
         <div id="Info">
           <CardTitle text="Langages, outils et système d'exploitation" />
           <div className="infoWrapper">
-            {competencesData.map((picture, index) => (
-              <LanguageCard key={index} image={picture.image} name={picture.name} />
+            {competencesData.map((picture) => (
+              <LanguageCard key={picture.name} image={picture.image} name={picture.name} />
             ))}
           </div>
-          
         </div>
+
         <CompetencesCard
           id="Framework"
           title="Framework, bibliothèque et SGBD"
           allPictures={frameworkData}
           needBtnGoTop={true}
         />
+
         <div id="SoftSkills">
           <CardTitle text="Soft skills" haveGoTopBtn={true} />
           <div className="infoWrapper">
-            {softSkillsData.map((picture, index) => (
-              <LanguageCard key={index} name={picture.name} />
+            {softSkillsData.map((picture) => (
+              <LanguageCard key={picture.name} name={picture.name} />
             ))}
           </div>
-          
         </div>
       </div>
     </main>
