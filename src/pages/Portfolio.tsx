@@ -1,5 +1,6 @@
-import { NavLink, Outlet } from "react-router-dom";
+import { Outlet } from "react-router-dom";
 import SectionHeader from "../components/common/SectionHeader";
+import "./../css/Portfolio.css"
 
 const links = [
   { anchor: "projects", description: "Projets personnels" },
@@ -20,7 +21,9 @@ const Portfolio = () => {
             isLink={true} 
         />
 
-        <Outlet />
+        <div className="main-portfolio">
+          <Outlet />
+        </div>
     </>
   );
 };
